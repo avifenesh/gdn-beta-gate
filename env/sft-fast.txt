@@ -22,7 +22,7 @@ diffusers==0.41.0
 dill==0.4.1
 docstring-parser==0.18.0
 einops==0.8.2
-filelock==3.32.3
+filelock==4.3.0
 fla-core==0.5.2
 flash-linear-attention==0.5.2
 frozenlist==1.8.0

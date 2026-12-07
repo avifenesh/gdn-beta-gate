@@ -26,7 +26,7 @@ defusedxml==0.7.1
 dill==0.4.1
 einops==0.8.2
 evaluate==0.4.6
-filelock==3.32.3
+filelock==4.3.0
 fla-core==0.5.2
 flash-linear-attention==0.5.2
 frozenlist==1.8.0
