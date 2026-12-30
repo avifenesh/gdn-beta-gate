@@ -161,7 +161,7 @@ propcache==0.5.4
 protobuf==7.36.2
 psutil==7.2.2
 py-cpuinfo==9.0.0
-pyarrow==25.0.1
+pyarrow==26.0.1
 pybase64==1.5.1
 pycountry==26.2.16
 pycparser==3.0
