@@ -1,6 +1,7 @@
 # Exact package versions of the vllm environment the paper's runs used (uv pip freeze of the x86_64 workstation venv, Python 3.12.13; the GB10 and RTX PRO 6000 hosts used the same versions).
 # Use: GRPO training (train_grpo_vllm.py), every vLLM readout (readout_vllm.py), vLLM batteries (vscore_4b.py, vcount.py, vbattery_olmo.py). Add flash-linear-attention 0.5.2 on PYTHONPATH for the trainer forward (env/fla-pylib.txt, WG_ML7_PYLIB).
 # Install: uv venv -p 3.12.13 && uv pip install -r env/vllm.txt --extra-index-url https://download.pytorch.org/whl/cu130
+# Raised after the runs for security fixes: certifi, filelock, pillow and pyarrow. The versions the runs used are in release v1.0.0.
 absl-py==2.5.0
 accelerate==1.15.0
 agent-detector==2.0.0

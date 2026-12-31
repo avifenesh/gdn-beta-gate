@@ -1,6 +1,7 @@
 # Exact package versions of the olmo environment the paper's runs used (uv pip freeze of the x86_64 workstation venv, Python 3.12.13; the GB10 and RTX PRO 6000 hosts used the same versions).
 # Use: Olmo-Hybrid-7B HF battery (src/gdn_gate/olmo/battery.py): the train environment plus lm-eval 0.4.13.
 # Install: uv venv -p 3.12.13 && uv pip install -r env/olmo.txt --extra-index-url https://download.pytorch.org/whl/cu130
+# Raised after the runs for security fixes: certifi, filelock and pyarrow. The versions the runs used are in release v1.0.0.
 absl-py==2.5.0
 accelerate==1.15.0
 aiohappyeyeballs==2.7.1
